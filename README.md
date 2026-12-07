@@ -11,7 +11,6 @@ Sumber data: [BPS, Jumlah Kunjungan Wisatawan Mancanegara per Bulan ke Indonesia
  
 | Berkas | Keterangan |
 |---|---|
-| `Laporan_24533391PA22572_Keyne_Elvaretta_Zulfa_Arafah.pdf` | Laporan |
-| `Peramalan_Wisman.ipynb` | Notebook (seluruh analisis dan model) |
+| `Laporan_Time series_Keyne Elvaretta.pdf` | Laporan |
+| `Notebook Time Series Wisman.ipynb` | Notebook (seluruh analisis dan model) |
 | `data/kunjungan_wisman_2008_2026.csv` | Data kunjungan wisman dari BPS |
-| `tabel_error.csv` | Tabel error semua metode (dihasilkan notebook) |
